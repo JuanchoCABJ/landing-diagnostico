@@ -33,6 +33,8 @@ landing-diagnostico/
 ```
 
 ## Links
+- **Repositorio:** https://github.com/JuanchoCABJ/landing-diagnostico
+- **Sitio publicado (GitHub Pages):** https://JuanchoCABJ.github.io/landing-diagnostico/
 
 - **Repositorio:** https://github.com/tu-usuario/landing-diagnostico
 - **Sitio publicado (GitHub Pages):** https://tu-usuario.github.io/landing-diagnostico/
